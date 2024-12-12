@@ -369,6 +369,6 @@ hashcat -a 0 -m 500 Desktop/passcrack.hashes /usr/share/wordlists/passwords.txt
 
 find / -name "ftpacctng" 2>/dev/null
 
-
+sudo tcpdump -i eth0 'tcp port 21' -vv -A
 
 D4taD0wnload

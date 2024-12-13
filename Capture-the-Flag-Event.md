@@ -12,6 +12,7 @@ tacmot
 Carolina1
 Jasmine1
 D4taD0wnload
+Sharks21
 
 http://cam.issplaylist.com - admin/admin
 
@@ -408,3 +409,55 @@ Administrator:500:aad3b435b51404eeaad3b435b51404ee:9953caea59972ee628e4210e8c0df
 DefaultAccount:503:aad3b435b51404eeaad3b435b51404ee:31d6cfe0d16ae931b73c59d7e0c089c0:::
 Guest:501:aad3b435b51404eeaad3b435b51404ee:31d6cfe0d16ae931b73c59d7e0c089c0:::
 WDAGUtilityAccount:504:aad3b435b51404eeaad3b435b51404ee:58f8e0214224aebc2c5f82fb7cb47ca1:::
+
+
+***
+Get-Service
+
+prosa has logged into the DC and is not part of the Tech team
+
+Administrator:500:aad3b435b51404eeaad3b435b51404ee:9953caea59972ee628e4210e8c0df890:::
+Guest:501:aad3b435b51404eeaad3b435b51404ee:31d6cfe0d16ae931b73c59d7e0c089c0:::
+krbtgt:502:aad3b435b51404eeaad3b435b51404ee:87e750e81266b7ae8a3144234801a7aa:::
+beva:1111:aad3b435b51404eeaad3b435b51404ee:481b68a3ddf2e0e665b7d2164f3bd130:::
+fgrant:1116:aad3b435b51404eeaad3b435b51404ee:954f889e4041cadc39f7fe8d3a399889:::
+prosa:1121:aad3b435b51404eeaad3b435b51404ee:9d5c7d52a9fe6adad03db7a4613937d6:::
+ghajsson:1122:aad3b435b51404eeaad3b435b51404ee:0b2953877a9de212457c130b9a89d2ef:::
+lrenate:1124:aad3b435b51404eeaad3b435b51404ee:37ad381e04859c49357263de296ceba1:::
+jorestes:1125:aad3b435b51404eeaad3b435b51404ee:e11964d9d31bc9dc34d5e6eaef6e0b06:::
+rlucian:1126:aad3b435b51404eeaad3b435b51404ee:f6008a80f4dd0a24c0e4ef8d9fd65cdd:::
+hrio:1127:aad3b435b51404eeaad3b435b51404ee:20bcab87f756de9a2a54f06c42fda949:::
+rogechukwukama:1128:aad3b435b51404eeaad3b435b51404ee:559a9308bfb3bd3c629660d899af2750:::
+ayoshie:1129:aad3b435b51404eeaad3b435b51404ee:02d12c843ed48a432747b9d27cd63370:::
+rkaede:1130:aad3b435b51404eeaad3b435b51404ee:9da0cee398996be5a26ff9a04ec3af75:::
+asayaka:1131:aad3b435b51404eeaad3b435b51404ee:c6c30bb3007aec6f62bf9e119428d881:::
+alucasta:1132:aad3b435b51404eeaad3b435b51404ee:c4ff9bf28b8d37ed63adc341e8318a8b:::
+jviktoria:1133:aad3b435b51404eeaad3b435b51404ee:753342c738814b573a27aaf07ec7562f:::
+ejonah:1134:aad3b435b51404eeaad3b435b51404ee:d7a862a131a9c684cd6ec8bc653a456b:::
+tamando:1136:aad3b435b51404eeaad3b435b51404ee:fdaa0930505604b22ba0e9f2f9c6646e:::
+cghislaine:1138:aad3b435b51404eeaad3b435b51404ee:fdaa0930505604b22ba0e9f2f9c6646e:::
+pemma:1140:aad3b435b51404eeaad3b435b51404ee:fdaa0930505604b22ba0e9f2f9c6646e:::
+aruben:1142:aad3b435b51404eeaad3b435b51404ee:fdaa0930505604b22ba0e9f2f9c6646e:::
+ops:1143:aad3b435b51404eeaad3b435b51404ee:874c8c65f5af1467a6c2fd6a0e5b2ea4:::
+DC1$:1008:aad3b435b51404eeaad3b435b51404ee:47287ccc0f42837946f1bf36fb5eb00f:::
+STOR$:1144:aad3b435b51404eeaad3b435b51404ee:1b79d4bf0dcb6b9c7c8177617efba695:::
+
+prosa:1121:aad3b435b51404eeaad3b435b51404ee:9d5c7d52a9fe6adad03db7a4613937d6:::
+
+9d5c7d52a9fe6adad03db7a4613937d6
+
+prosa password: Sharks21
+
+
+***
+Sunset ISP
+
+mail.issplaylist.com
+
+prosa@sunsetisp.com
+
+prosa@issplaylist.com
+
+josh
+
+password123

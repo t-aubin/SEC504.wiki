@@ -461,3 +461,19 @@ prosa@issplaylist.com
 josh
 
 password123
+
+Nmap scan report for caffe.issplaylist.com (10.142.145.130)
+Host is up (0.037s latency).
+Not shown: 999 closed ports
+PORT      STATE SERVICE
+11111/tcp open  vce
+
+nc 10.142.145.130 11111
+
+97 Connectivity
+
+4 ping test
+
+8.8.8.8 && ls
+
+
